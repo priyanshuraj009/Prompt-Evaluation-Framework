@@ -1,0 +1,22 @@
+[
+  {
+    "id": "p1",
+    "prompt": "Explain the concept of recursion in programming to a complete beginner, using a simple real-world analogy.",
+    "criteria": "The explanation should be beginner-friendly, use a clear and accurate analogy, and correctly describe recursion (a function calling itself with a base case)."
+  },
+  {
+    "id": "p2",
+    "prompt": "Write a polite email to a client informing them that the project deadline will be delayed by one week.",
+    "criteria": "The email should be professional, take responsibility without being overly apologetic, clearly state the new deadline, and briefly explain the reason."
+  },
+  {
+    "id": "p3",
+    "prompt": "Summarize the main causes of climate change in exactly 3 bullet points.",
+    "criteria": "The summary must have exactly 3 bullet points, be factually accurate, and cover the most significant causes (e.g. greenhouse gas emissions, deforestation, fossil fuel use)."
+  },
+  {
+    "id": "p4",
+    "prompt": "Generate a Python function that checks whether a given string is a palindrome, including a docstring and one example usage.",
+    "criteria": "The code must be correct Python, handle case sensitivity sensibly, include a docstring, and show a working example."
+  }
+]
